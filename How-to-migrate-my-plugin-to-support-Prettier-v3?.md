@@ -1,5 +1,5 @@
 Prettier v3 will change the plugin's interface.
-So this document describes how to migrate to v3 for plugin developers.
+This document describes how to migrate to v3 for plugin developers.
 
 ## 1. Remove use of `prettier.doc.build.concat()`, use array literal instead.
 
